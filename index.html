@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Paquimetro poo</title>
+    <link href="style.css" rel="stylesheet"> 
+</head>
+<body>
+    <div class="container">
+    <h1>Simulador de Parquimetro</h1>
+    
+    <div class ="tabela-tarifas">
+        <h3>Tabela de tarifas</h3>
+
+        <ul>
+            <li><strong>R$ 1,00</strong> - 30 minutos</li>
+            <li><strong>R$ 1,75</strong> - 60 minutos</li>
+            <li><strong>R$ 3,00</strong> - 120 minutos (Maximo)</li>
+        </ul>
+    </div>
+
+    <form id = "parquimetroForm">
+        <label for="valorInserido"> Insira o valor em dinheiro (R$):</label>
+        <input
+            type="number"
+            id="valorInserido"
+            step="0.01"
+            min="0.01"
+            placeholder="Ex: 2.50"
+            required
+        >
+
+        <button type="submit" > Calcular Tempo </button>
+
+    </form>
+    
+        <div id="resultado" class="resultado-box"></div>
+
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
